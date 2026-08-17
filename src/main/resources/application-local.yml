@@ -1,0 +1,12 @@
+spring:
+  ai:
+    ollama:
+      chat:
+        model: none
+    openai:
+      api-key: ${ROUTER_API_KEY}
+      base-url: https://openrouter.ai/api/v1
+      chat:
+        model: GPT-4o-mini
+        options:
+          temperature: 0.3

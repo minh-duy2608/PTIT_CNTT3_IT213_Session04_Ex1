@@ -1,0 +1,6 @@
+spring:
+    application:
+        name: Bai1_IT213_SS04
+
+    profiles:
+        active: local
